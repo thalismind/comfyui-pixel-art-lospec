@@ -1,0 +1,22 @@
+[project]
+name = "comfyui-pixel-art-lospec"
+version = "0.1.0"
+description = "Pixel Art Lospec Palette: loads a palette from the Lospec palette list (lospec.com) by name, with its author credit, for the palette lock in Pixel Art Nodes or any node that takes a #rrggbb list. Fetches each palette from lospec.com once, then caches it."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+classifiers = [
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/thalismind/comfyui-pixel-art-lospec"
+Documentation = "https://github.com/thalismind/comfyui-pixel-art-lospec#readme"
+Issues = "https://github.com/thalismind/comfyui-pixel-art-lospec/issues"
+
+[tool.comfy]
+PublisherId = "thalisai"
+DisplayName = "Pixel Art Lospec Palettes"
+Icon = "https://raw.githubusercontent.com/thalismind/comfyui-pixel-art-lospec/main/docs/registry/icon.png"

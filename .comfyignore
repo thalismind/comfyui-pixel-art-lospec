@@ -1,0 +1,7 @@
+# Left out of the Comfy registry package (comfy node publish); the GitHub repo keeps them.
+# Development and CI only: nothing here runs inside ComfyUI.
+.comfyignore
+.github/
+tests/
+# The registry loads the icon from GitHub (pyproject [tool.comfy]).
+docs/registry/
